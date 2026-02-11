@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Science Girl Analyzer 😄</title>
+<style>
+body{
+    text-align:center;
+    font-family:Arial;
+    background:linear-gradient(to right,#74ebd5,#acb6e5);
+    padding-top:80px;
+}
+input{
+    padding:10px;
+    font-size:16px;
+}
+button{
+    padding:10px 20px;
+    font-size:16px;
+    cursor:pointer;
+}
+#result{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<h1>Science Girl Analyzer 😄</h1>
+
+<input type="text" id="name" placeholder="Enter your name">
+<br><br>
+
+<p>Favourite Question:</p>
+<select id="fav">
+  <option value="">Select one</option>
+  <option value="aapko kya">Aapko kya?</option>
+  <option value="pata nahi">Pata nahi</option>
+  <option value="kyu batau">Kyu batau?</option>
+</select>
+
+<br><br>
+<button onclick="analyze()">Analyze</button>
+
+<div id="result"></div>
+
+<script>
+function analyze(){
+    var name = document.getElementById("name").value;
+    var fav = document.getElementById("fav").value;
+
+    if(name==""){
+        document.getElementById("result").innerHTML="Naam toh daalo madam 😄";
+    }else{
+        document.getElementById("result").innerHTML=
+        "Intelligence Level: 99% 🧠<br>" +
+        "Attitude Level: 75% 😏<br>" +
+        "Danger Level: High ⚠️<br><br>" +
+        "Favourite Question: " + fav + " 😄<br><br>" +
+        "Conclusion: Science wali ho… isliye thodi special ho 😉";
+    }
+}
+</script>
+
+</body>
+</html>
